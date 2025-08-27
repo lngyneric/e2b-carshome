@@ -1,0 +1,145 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "title": "Your Reliable Car Rental Partner in Riyadh",
+    "description": "Experience premium car rental services with our extensive fleet of well-maintained vehicles. From economy cars to luxury sedans, we provide reliable transportation solutions for all your needs in Riyadh.",
+    "bookNow": "Book Now",
+    "viewFleet": "View Fleet"
+  },
+  "features": {
+    "title": "Why Choose Us",
+    "subtitle": "Premium Car Rental Experience",
+    "availability": {
+      "title": "24/7 Availability",
+      "description": "Book and pick up your rental car anytime, day or night, with our round-the-clock service."
+    },
+    "insurance": {
+      "title": "Fully Insured Vehicles",
+      "description": "All our vehicles come with comprehensive insurance coverage for your peace of mind."
+    },
+    "locations": {
+      "title": "Multiple Locations",
+      "description": "Convenient pickup and drop-off locations throughout Riyadh for your convenience."
+    }
+  },
+  "testimonials": {
+    "title": "What Our Customers Say",
+    "reviews": [
+      {
+        "text": "Excellent service! The car was clean, well-maintained, and the booking process was seamless. Highly recommend Car Home Riyadh for anyone looking for reliable car rental.",
+        "author": "Ahmed Al-Rashid",
+        "title": "Business Executive"
+      },
+      {
+        "text": "Great experience with Car Home Riyadh. The staff was professional and the vehicle exceeded my expectations. Will definitely use their services again.",
+        "author": "Sarah Johnson",
+        "title": "Tourist"
+      },
+      {
+        "text": "Affordable prices and excellent customer service. The pickup and drop-off process was very convenient. Car Home Riyadh is my go-to car rental service.",
+        "author": "Mohammed Hassan",
+        "title": "Local Resident"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Rent Your Car?",
+    "subtitle": "Book Your Perfect Ride Today.",
+    "description": "Join thousands of satisfied customers who trust Car Home Riyadh for their transportation needs. Book now and experience the difference.",
+    "bookNow": "Book Now"
+  },
+  "footer": {
+    "description": "Your trusted car rental partner in Riyadh, providing premium vehicles and exceptional service for all your transportation needs.",
+    "services": {
+      "title": "Services",
+      "economyCars": "Economy Cars",
+      "luxuryCars": "Luxury Cars",
+      "longTermRental": "Long-term Rental",
+      "airportTransfer": "Airport Transfer"
+    },
+    "support": {
+      "title": "Support",
+      "helpCenter": "Help Center",
+      "contactUs": "Contact Us",
+      "bookingSupport": "Booking Support",
+      "emergencyAssistance": "Emergency Assistance"
+    },
+    "company": {
+      "title": "Company",
+      "aboutUs": "About Us",
+      "careers": "Careers",
+      "news": "News",
+      "partnerships": "Partnerships"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "rentalAgreement": "Rental Agreement",
+      "insurance": "Insurance Policy"
+    },
+    "copyright": "© 2024 Car Home Riyadh. All rights reserved."
+  },
+  "pricing": {
+    "title": "Pricing Plans",
+    "subtitle": "Choose Your Perfect Rental Plan",
+    "description": "Transparent pricing, quality service, making every trip worth your investment",
+    "duration": {
+      "daily": "Daily",
+      "weekly": "Weekly",
+      "monthly": "Monthly"
+    },
+    "unit": {
+      "daily": "/day",
+      "weekly": "/week",
+      "monthly": "/month"
+    },
+    "economy": {
+      "name": "Economy",
+      "description": "Affordable and reliable choice",
+      "features": {
+        "insurance": "Full Insurance",
+        "gps": "Free GPS Navigation",
+        "roadside": "24/7 Roadside Assistance",
+        "cancellation": "Free Cancellation (24h)"
+      }
+    },
+    "comfort": {
+      "name": "Comfort",
+      "description": "Perfect balance of comfort and value",
+      "features": {
+        "insurance": "Full Insurance",
+        "gps": "Free GPS Navigation",
+        "roadside": "24/7 Roadside Assistance",
+        "cancellation": "Free Cancellation (Anytime)",
+        "childSeat": "Free Child Seat",
+        "wifi": "In-car WiFi"
+      }
+    },
+    "luxury": {
+      "name": "Luxury",
+      "description": "Premium experience for discerning travelers",
+      "features": {
+        "insurance": "Full Insurance",
+        "gps": "Free GPS Navigation",
+        "roadside": "24/7 Roadside Assistance",
+        "cancellation": "Free Cancellation (Anytime)",
+        "childSeat": "Free Child Seat",
+        "wifi": "In-car WiFi",
+        "concierge": "Dedicated Concierge",
+        "airport": "Free Airport Transfer"
+      }
+    },
+    "popular": "Most Popular",
+    "bookNow": "Book Now",
+    "additionalInfo": "All prices include taxes • Online payment supported • 7-day money-back guarantee",
+    "viewTerms": "View detailed terms →"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "header": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务",
+    "pricing": "价格",
+    "contact": "联系我们",
+    "getStarted": "立即开始"
+  },
+  "hero": {
+    "title": "您在利雅得值得信赖的汽车租赁伙伴",
+    "description": "体验我们优质的汽车租赁服务，拥有维护良好的庞大车队。从经济型轿车到豪华轿车，我们为您在利雅得的所有出行需求提供可靠的交通解决方案。",
+    "bookNow": "立即预订",
+    "viewFleet": "查看车队"
+  },
+  "features": {
+    "title": "为什么选择我们",
+    "subtitle": "优质汽车租赁体验",
+    "availability": {
+      "title": "24/7全天候服务",
+      "description": "通过我们的全天候服务，随时预订和取车，无论白天还是夜晚。"
+    },
+    "insurance": {
+      "title": "全保险车辆",
+      "description": "我们所有车辆都配备全面的保险覆盖，让您安心无忧。"
+    },
+    "locations": {
+      "title": "多个服务点",
+      "description": "在利雅得各地设有便利的取车和还车地点，为您提供便利。"
+    }
+  },
+  "testimonials": {
+    "title": "客户评价",
+    "reviews": [
+      {
+        "text": "服务非常棒！车辆干净、维护良好，预订流程非常顺畅。强烈推荐利雅得汽车之家给任何寻找可靠汽车租赁的人。",
+        "author": "艾哈迈德·拉希德",
+        "title": "商务主管"
+      },
+      {
+        "text": "在利雅得汽车之家的体验很棒。工作人员很专业，车辆超出了我的期望。一定会再次使用他们的服务。",
+        "author": "莎拉·约翰逊",
+        "title": "游客"
+      },
+      {
+        "text": "价格实惠，客户服务优秀。取车和还车过程非常便利。利雅得汽车之家是我首选的汽车租赁服务。",
+        "author": "穆罕默德·哈桑",
+        "title": "当地居民"
+      }
+    ]
+  },
+  "cta": {
+    "title": "准备租车了吗？",
+    "subtitle": "立即预订您的完美座驾。",
+    "description": "加入数千名信任利雅得汽车之家满足出行需求的满意客户。立即预订，体验不同之处。",
+    "bookNow": "立即预订"
+  },
+  "footer": {
+    "description": "您在利雅得值得信赖的汽车租赁伙伴，为您的所有出行需求提供优质车辆和卓越服务。",
+    "services": {
+      "title": "服务",
+      "economyCars": "经济型轿车",
+      "luxuryCars": "豪华轿车",
+      "longTermRental": "长期租赁",
+      "airportTransfer": "机场接送"
+    },
+    "support": {
+      "title": "支持",
+      "helpCenter": "帮助中心",
+      "contactUs": "联系我们",
+      "bookingSupport": "预订支持",
+      "emergencyAssistance": "紧急援助"
+    },
+    "company": {
+      "title": "公司",
+      "aboutUs": "关于我们",
+      "careers": "招聘",
+      "news": "新闻",
+      "partnerships": "合作伙伴"
+    },
+    "legal": {
+      "title": "法律",
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "rentalAgreement": "租赁协议",
+      "insurance": "保险政策"
+    },
+    "copyright": "© 2024 利雅得汽车之家。保留所有权利。"
+  },
+  "pricing": {
+    "title": "价格方案",
+    "subtitle": "选择适合您的租车方案",
+    "description": "透明的价格，优质的服务，让您的每一次出行都物超所值",
+    "duration": {
+      "daily": "日租",
+      "weekly": "周租",
+      "monthly": "月租"
+    },
+    "unit": {
+      "daily": "/天",
+      "weekly": "/周",
+      "monthly": "/月"
+    },
+    "economy": {
+      "name": "经济型",
+      "description": "经济实惠的可靠选择",
+      "features": {
+        "insurance": "全险保障",
+        "gps": "免费GPS导航",
+        "roadside": "24小时道路救援",
+        "cancellation": "免费取消（24小时）"
+      }
+    },
+    "comfort": {
+      "name": "舒适型",
+      "description": "舒适与价值的完美平衡",
+      "features": {
+        "insurance": "全险保障",
+        "gps": "免费GPS导航",
+        "roadside": "24小时道路救援",
+        "cancellation": "免费取消（随时）",
+        "childSeat": "免费儿童座椅",
+        "wifi": "车载WiFi"
+      }
+    },
+    "luxury": {
+      "name": "豪华型",
+      "description": "尊贵体验的奢华之选",
+      "features": {
+        "insurance": "全险保障",
+        "gps": "免费GPS导航",
+        "roadside": "24小时道路救援",
+        "cancellation": "免费取消（随时）",
+        "childSeat": "免费儿童座椅",
+        "wifi": "车载WiFi",
+        "concierge": "专属客服",
+        "airport": "免费机场接送"
+      }
+    },
+    "popular": "最受欢迎",
+    "bookNow": "立即预订",
+    "additionalInfo": "所有价格均含税费 • 支持在线支付 • 7天无理由退款",
+    "viewTerms": "查看详细条款 →"
+  }
+}
